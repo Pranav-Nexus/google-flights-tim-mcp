@@ -74,3 +74,7 @@ Run the `mcp-verify` audit:
 node "C:/Users/harih/source/repos/mcp-verify/bin/mcp-verify.js" run node dist/index.js
 ```
 Score: **100/100 (Grade A+, 0 errors, 0 warnings, 0 suggestions)**.
+
+---
+
+Built by **[Pranav H](https://pranav-nexus.github.io/)** — [Portfolio](https://pranav-nexus.github.io/)
